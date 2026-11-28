@@ -2,7 +2,7 @@
 
 <img src="public/icons/icon-512.png" alt="Logo TikTokSnap" width="120" height="120" />
 
-# TikTokSnap
+# SnapTiktok
 
 **Download video TikTok tanpa watermark — cepat, gratis, tanpa akun.**
 
