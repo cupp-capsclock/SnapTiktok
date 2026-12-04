@@ -4,9 +4,9 @@
 
 # SnapTiktok
 
-**Download video TikTok tanpa watermark — cepat, gratis, tanpa akun.**
+**Unduh video TikTok tanpa watermark — cepat, gratis, tanpa akun.**
 
-Unduh video (MP4) dan ekstrak audio (MP3) langsung dari browser, dengan tampilan modern, responsif, dan mode gelap/terang.
+Unduh video (MP4) dan ekstrak audio (MP3) langsung dari browser, dengan tampilan modern, responsif, serta mode gelap/terang.
 
 ![Node.js](https://img.shields.io/badge/Node.js-18+-339933?logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-4-000000?logo=express&logoColor=white)
@@ -15,14 +15,14 @@ Unduh video (MP4) dan ekstrak audio (MP3) langsung dari browser, dengan tampilan
 ![Vercel](https://img.shields.io/badge/Deployed_on-Vercel-000000?logo=vercel&logoColor=white)
 ![License](https://img.shields.io/badge/License-All_Rights_Reserved-red)
 
-[Fitur](#-fitur) · [Cara Pakai](#-cara-menggunakan) · [Tech Stack](#-tech-stack) · [Keamanan](#-keamanan--etika) · [Lisensi](#-lisensi) · [Pembuat](#-pembuat)
+[Fitur](#-fitur) · [Cara Pakai](#-cara-menggunakan) · [Tech Stack](#-tech-stack) · [Peringatan Fork](#-peringatan-untuk-fork--clone) · [Keamanan](#-keamanan--etika) · [Lisensi](#-lisensi) · [Pembuat](#-pembuat)
 
 </div>
 
 ---
 
 > [!IMPORTANT]
-> TikTokSnap **tidak berafiliasi dengan TikTok Inc.** Unduh hanya konten milikmu atau yang sudah mendapat izin pemiliknya.
+> SnapTiktok **tidak berafiliasi dengan TikTok Inc.** Unduh hanya konten milikmu atau yang sudah mendapat izin dari pemiliknya.
 
 ## ✨ Fitur
 
@@ -70,11 +70,45 @@ Tanpa instalasi dan tanpa akun — langsung pakai lewat browser.
 | Font | Poppins (display) + Inter (body) |
 | Ekstraksi | Provider pihak ketiga (tikwm.com) |
 
+## ⚠️ Peringatan untuk Fork / Clone
+
+> [!WARNING]
+> **Membuat fork, meng-clone, atau mengambil kode repositori ini TIDAK memberi hak untuk memakainya sebagai layanan publik atau produk sendiri.**
+
+Jika kamu mengambil repositori ini untuk tujuan apa pun di luar evaluasi pribadi, kamu **wajib** memperhatikan hal berikut:
+
+**1. Dapatkan izin tertulis terlebih dahulu**
+Penggunaan, modifikasi, distribusi, maupun hosting ulang memerlukan izin tertulis dari pembuat. Hubungi [mkdircup di GitHub](https://github.com/mkdircup).
+
+**2. Identitas merek HARUS diganti** (jika sudah mendapat izin)
+- [ ] Nama **TikTokSnap** / **SnapTiktok** di seluruh berkas (HTML, `manifest.json`, meta tag, judul halaman).
+- [ ] Logo dan seluruh ikon di `public/icons/`.
+- [ ] Desain, tata letak, dan aset visual khas proyek ini.
+- [ ] Domain, URL kanonik, dan tag Open Graph / Twitter Card.
+
+**3. Atribusi TIDAK boleh dihapus**
+Catatan hak cipta dan atribusi pembuat harus tetap dipertahankan sesuai berkas [LICENSE](LICENSE).
+
+**4. Ganti seluruh konfigurasi milikmu sendiri**
+- [ ] Environment variable, kunci API, dan rahasia (jangan pernah memakai atau meng-commit milik orang lain).
+- [ ] Proyek Vercel dan domain — gunakan akun serta deployment sendiri.
+- [ ] Analytics, tracker, dan integrasi pihak ketiga.
+- [ ] Batas rate limiting sesuai kapasitasmu.
+
+**5. Tanggung jawab hukum ada pada kamu**
+Pembuat tidak bertanggung jawab atas penyalahgunaan, pelanggaran hak cipta, pelanggaran ketentuan layanan TikTok, atau kerugian apa pun akibat penggunaan salinan kode ini.
+
+> [!CAUTION]
+> Pelanggaran terhadap ketentuan di atas dapat berujung pada **laporan DMCA / takedown** dan tindakan hukum yang berlaku.
+
 ## 🔒 Keamanan & Etika
 
 - Rate limiting aktif pada seluruh endpoint `/api/` untuk mencegah penyalahgunaan.
 - Layanan bergantung pada provider pihak ketiga tidak resmi, sehingga ketersediaannya dapat berubah sewaktu-waktu.
+- Hormati hak cipta kreator; jangan unggah ulang konten orang lain tanpa izin.
 - Seluruh merek dagang adalah milik pemiliknya masing-masing.
+
+Menemukan celah keamanan? Laporkan secara privat lewat [GitHub](https://github.com/mkdircup), bukan di issue publik.
 
 ## 📜 Lisensi
 
