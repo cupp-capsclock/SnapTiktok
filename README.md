@@ -133,19 +133,7 @@ Detail lengkap ada di berkas [LICENSE](LICENSE). Untuk permintaan izin, hubungi 
 
 Jika proyek ini membantu, beri ⭐ di GitHub
 
-© 2026 SnapTiktok — Made with ♥ by **mkdircup**
+© 2026 SnapTiktok — Made with  by **mkdircup**
 
 </div>
 
-## Google AdSense
-
-Integrasi AdSense bersifat opsional dan **nonaktif secara default**. Aktifkan dengan environment variable (lokal: `.env`, Vercel: Project Settings → Environment Variables):
-
-| Variable | Contoh | Keterangan |
-|---|---|---|
-| `ADSENSE_CLIENT` | `ca-pub-XXXXXXXXXXXXXXXX` | Publisher ID asli. Memasang script di `<head>` dan membuat `/ads.txt` otomatis. |
-| `ADSENSE_SLOT_1` | `1234567890` | ID unit iklan (di antara Riwayat & Features). |
-| `ADSENSE_SLOT_2` | `0987654321` | ID unit iklan (di antara Features & FAQ). |
-
-Tanpa `ADSENSE_CLIENT` yang valid: tidak ada script iklan, tidak ada slot, dan `/ads.txt` mengembalikan 404.
-Tanpa `ADSENSE_SLOT_*`: hanya script AdSense yang dimuat (cukup untuk verifikasi situs), belum ada iklan tampil.
